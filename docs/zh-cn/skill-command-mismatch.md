@@ -52,6 +52,7 @@ v0.4 中对应的现行命令是：`neoskills tap <url>`、`neoskills list`、`n
 1. **更新两个技能的 `SKILL.md`**：把旧路径换成 v0.4 的 `config.yaml` / `taps/`，把旧命令换成 `tap / install / link / list`。
 2. **加入 CI 校验**：扫描所有 `SKILL.md` 中出现的 `neoskills <subcommand>`，检查该子命令是否在 `src/neoskills/cli/main.py` 中注册。命令被删除或改名时让检查失败，避免再次漂移。
 3. **给内置技能补 `ontology.yaml`**：目前两个技能都是 L0（只有 `SKILL.md`），与项目倡导的渐进式丰富不一致；补上 L1 元数据可作为 dogfooding 示范。
+4. **版本号同步检查**：`pyproject.toml` 与 `src/neoskills/__init__.py` 已是 0.4.2（提交 `7c4dada`），但 `CLAUDE.md` 开头仍写 "Current version: 0.4.1"。建议在 CI 中校验文档里的版本号与代码一致。
 
 ## 复核方式
 
